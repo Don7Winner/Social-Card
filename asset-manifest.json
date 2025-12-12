@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Social-Card/static/css/main.1f1b90b8.css",
+    "main.js": "/Social-Card/static/js/main.1f30c5e0.js",
+    "index.html": "/Social-Card/index.html",
+    "main.1f1b90b8.css.map": "/Social-Card/static/css/main.1f1b90b8.css.map",
+    "main.1f30c5e0.js.map": "/Social-Card/static/js/main.1f30c5e0.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1f1b90b8.css",
+    "static/js/main.1f30c5e0.js"
+  ]
+}
