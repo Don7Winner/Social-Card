@@ -1,0 +1,265 @@
+*{
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  height: 100vh;
+  transition: background-color 0.5s ease;
+}
+.header{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  margin-bottom: 20px;
+  padding: 1rem 5rem;
+
+}
+.toggle-container {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+body.dark-mode {
+  background-color: #20222f;
+  color: #fff;
+}
+
+body.light-mode {
+  background-color: #fff;
+  color: #333;
+}
+
+/* Your existing switch styles */
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 50px;
+  height: 26px;
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ccc;
+  -webkit-transition: .4s;
+  transition: .4s;
+  border-radius: 50px;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 20px;
+  width: 20px;
+  left: 2px;
+  bottom: 3px;
+  background-color: white;
+  -webkit-transition: .4s;
+  transition: .4s;
+  border-radius: 50%;
+}
+
+input:checked + .slider {
+  background-color: #2196F3;
+}
+
+input:checked + .slider:before {
+  -webkit-transform: translateX(26px);
+  -ms-transform: translateX(26px);
+  transform: translateX(26px);
+}
+
+/* SOCIAL MEDIA CARD STYLE */
+.Card-Container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 1rem 5rem;
+}
+.icon-container{
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-weight: 700;
+}
+.description{
+  font-size: 0.9rem;
+  letter-spacing: 5px;
+  color: #646d91;
+  margin-bottom: 2rem;
+}
+.Card-Container-items{
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.4);
+  padding: 1.5rem 0;
+  cursor: pointer;
+  width: 280px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.5s ease;
+}
+.Card-Container-items:hover {
+  background-color: #333a56;
+  scale: 1.05;
+  transition: all 0.5s ease;
+}
+.Card-Container-items.light-mode{
+  background-color: #f1f3f5;
+}
+.Card-Container-items.light-mode:hover{
+  background-color: #dee2e6;
+}
+h1 {
+  font-size: 3rem;
+  margin-top: 1rem;
+}
+.handle {
+  color: #646d91;
+}
+.date {
+  color: #28796f;
+  font-size: 0.9rem;
+}
+/* STYLING FOR SUB CARD COMPONENT  */
+.SubCard {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 1rem 5rem;
+}
+.sub-card {
+  padding: 0;
+}
+h2 {
+  margin-bottom: 1rem;
+}
+.sub-icon-container {
+   display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 1.5rem;
+  width: 100%;
+  margin-bottom: 2rem;
+}
+.num-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 0 1.5rem;
+}
+.num-container p:first-child {
+  font-size: 2rem;
+  font-weight: bold;
+}
+.percentage {
+  font-weight: 700;
+  display: flex;
+  justify-content: center;
+}
+hr{
+  display: none;
+}
+
+/* RESPONSIVENESS  */
+@media (max-width: 1074px){
+  .header-h1{
+    font-size: 2.5rem;
+  }
+}
+@media (max-width: 910px){
+  .header-h1{
+    font-size: 2rem;
+  }
+}
+@media (max-width: 720px){
+  .header {
+    padding: 1rem;
+  }
+  .SubCard {
+    padding: 1rem;
+  }
+  .header-h1{
+    font-size: 1.512rem;
+  }
+  .Card-Container {
+    padding: 1rem;
+  }
+}
+@media (max-width: 610px){
+  .Card-Container{
+    justify-content: center;
+  }
+  .header-h1 {
+    font-size: 1.2rem;
+  }
+  .Card-Container-items, .Card-Container {
+    width: 400px;
+  }
+  h2 {
+    text-align: center;
+  }
+}
+@media (max-width: 425px){
+  .Card-Container-items, .Card-Container {
+    width: 100%;
+  }
+  .sub-card {
+    padding: 1rem 0;
+  }
+  .header-h1 {
+    font-size: 1.3trem;
+  }
+  .header{
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .toggle-container{
+    justify-content: space-between;
+    width: 100%;
+  }
+  .switch {
+  width: 40px;
+  height: 20px;
+}
+.slider:before {
+  height: 15px;
+  width: 15px;
+}
+input:checked + .slider:before {
+  transform: translateX(20px);
+}
+h2{
+  text-align: left;
+}
+hr{
+  display: block;
+  width: 100%;
+  margin: 0.5rem 0;
+  border: 0.5px solid  #868e96;
+}
+}
